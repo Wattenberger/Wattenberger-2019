@@ -517,7 +517,7 @@ const CssCascade = () => {
           <h2>That’s it!</h2>
 
           <p>
-            Hopefully, this helps clear up some confusion about styles are prioritized!
+            Hopefully, this helps clear up some confusion about how styles are prioritized!
           </p>
 
           <p>
